@@ -1,11 +1,11 @@
 import React from "react";
-import ListProducts_SP from "./ListProducts_SP";
+import ProductList from "./ProductList";
 
 function App() {
   return (
-    <div style={{ padding: "20px" }}>
-      <h1>🛍️ Danh sách sản phẩm từ Supabase</h1>
-      <ListProducts_SP />
+    <div>
+      <h1 style={{ textAlign: "center" }}>🛍️ Quản lý sản phẩm (React + Supabase)</h1>
+      <ProductList />
     </div>
   );
 }
